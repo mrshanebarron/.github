@@ -1,0 +1,4 @@
+# Default funding config — applied to any mrshanebarron/* repo without its own
+# .github/FUNDING.yml. See https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/displaying-a-sponsor-button-in-your-repository
+
+github: [mrshanebarron]
